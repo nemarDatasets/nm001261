@@ -1,0 +1,21 @@
+{
+  "Name": "DeGennaro_MultipleAwakenings",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Serena Scarpelli",
+    "Luigi De Gennaro"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.22086266.v2",
+      "URL": "https://figshare.com/articles/dataset/DeGennaro_MultipleAwakenings/22086266/2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/DeGennaro_MultipleAwakenings/22086266/2"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

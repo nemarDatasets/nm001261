@@ -1,0 +1,19 @@
+{
+  "TaskName": "Multiple awakenings",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2220.996,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Polysomnography with planned-provoked awakenings from REM or NREM sleep after at least 5 min without stage shifts (first name of the subject called through an interphone); participants reported whether they had a dream experience just before awakening. Each file is the PSG of one sample ending at an awakening (ExperimentalDescription.txt, DREAM dataset 9, De Gennaro lab, Sapienza University of Rome)."
+}
