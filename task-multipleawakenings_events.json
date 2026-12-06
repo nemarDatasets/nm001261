@@ -1,0 +1,51 @@
+{
+  "onset": {
+    "Description": "Onset of the final scored 20-second sleep epoch immediately preceding the provoked awakening",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the final scored Rechtschaffen & Kales sleep epoch preceding awakening",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Combined final pre-awakening sleep stage and subsequent DREAM recall classification from upstream Records.csv",
+    "Levels": {
+      "N1_dream_experience": "Provoked awakening from N1 sleep followed by DREAM classification 'dream_experience' (Last sleep stage=1, Experience=2 in upstream Records.csv).",
+      "N1_no_dream_experience": "Provoked awakening from N1 sleep followed by DREAM classification 'no_dream_experience' (Last sleep stage=1, Experience=0 in upstream Records.csv).",
+      "N2_dream_experience": "Provoked awakening from N2 sleep followed by DREAM classification 'dream_experience' (Last sleep stage=2, Experience=2 in upstream Records.csv).",
+      "N2_no_dream_experience": "Provoked awakening from N2 sleep followed by DREAM classification 'no_dream_experience' (Last sleep stage=2, Experience=0 in upstream Records.csv).",
+      "N2_no_experience_or_without_recall": "Provoked awakening from N2 sleep followed by DREAM classification 'no_experience_or_without_recall' (Last sleep stage=2, Experience=-2 in upstream Records.csv).",
+      "N3_dream_experience": "Provoked awakening from N3 sleep followed by DREAM classification 'dream_experience' (Last sleep stage=3, Experience=2 in upstream Records.csv).",
+      "N3_no_dream_experience": "Provoked awakening from N3 sleep followed by DREAM classification 'no_dream_experience' (Last sleep stage=3, Experience=0 in upstream Records.csv).",
+      "NREM4_dream_experience": "Provoked awakening from NREM4 sleep followed by DREAM classification 'dream_experience' (Last sleep stage=4, Experience=2 in upstream Records.csv).",
+      "REM_dream_experience": "Provoked awakening from REM sleep followed by DREAM classification 'dream_experience' (Last sleep stage=5, Experience=2 in upstream Records.csv).",
+      "REM_no_dream_experience": "Provoked awakening from REM sleep followed by DREAM classification 'no_dream_experience' (Last sleep stage=5, Experience=0 in upstream Records.csv).",
+      "REM_no_experience_or_without_recall": "Provoked awakening from REM sleep followed by DREAM classification 'no_experience_or_without_recall' (Last sleep stage=5, Experience=-2 in upstream Records.csv)."
+    }
+  },
+  "last_sleep_stage": {
+    "Description": "Scored Rechtschaffen & Kales sleep stage of the final 20 s epoch preceding awakening (Last sleep stage in Records.csv)",
+    "Levels": {
+      "N1": "Non-REM sleep stage 1 (code 1)",
+      "N2": "Non-REM sleep stage 2 (code 2)",
+      "N3": "Non-REM slow-wave sleep stage 3 (code 3)",
+      "NREM4": "Non-REM slow-wave sleep stage 4 under Rechtschaffen & Kales criteria (code 4)",
+      "REM": "Rapid eye movement sleep (code 5)"
+    }
+  },
+  "dream_experience": {
+    "Description": "DREAM mentation report classification upon provoked awakening (Experience in Records.csv)",
+    "Levels": {
+      "dream_experience": "Participant reported a dream experience prior to awakening (code 2)",
+      "no_dream_experience": "Participant reported no dream experience prior to awakening (code 0)",
+      "no_experience_or_without_recall": "No dream experience or white dream without content recall (code -2)"
+    }
+  },
+  "awakening_clock_time": {
+    "Description": "Wall-clock time of provoked awakening (HH:MM:SS) from upstream Records.csv"
+  },
+  "subject_age_at_recording": {
+    "Description": "Participant age in years at the time of this session from upstream Records.csv",
+    "Units": "years"
+  }
+}

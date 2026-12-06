@@ -1,5 +1,34 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Unique BIDS participant identifier matching Subject ID in upstream Records.csv"
+  },
+  "age": {
+    "Description": "Participant age in years at their earliest recorded session in upstream Records.csv (session-specific age is also recorded in each *_events.tsv)",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex reported in upstream Records.csv (0=male, 1=female in DREAM Records-README.txt)",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "group": {
+    "Description": "Clinical/health status from upstream Records.csv Subject healthy=1",
+    "Levels": {
+      "healthy": "Healthy adult university student volunteer with regular sleep habits and no neurological, psychiatric, or sleep disorders"
+    }
+  },
+  "n_sessions": {
+    "Description": "Number of experimental night sessions included for this participant",
+    "Units": "sessions"
+  },
+  "n_awakenings": {
+    "Description": "Total number of pre-awakening PSG recordings across all sessions for this participant",
+    "Units": "recordings"
+  },
+  "n_dream_recall": {
+    "Description": "Number of awakenings in which the participant reported dream experience with recall (Experience=2)",
+    "Units": "recordings"
   }
 }

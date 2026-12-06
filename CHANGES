@@ -1,11 +1,5 @@
+1.0.2 2026-12-06
+  - Added verbatim Sapienza University of Rome Department of Psychology IRB approval and informed-consent statement from Scarpelli et al. (2020, doi:10.2147/NSS.S279786).
+  - Added per-participant demographics from upstream Records.csv (participants.tsv/json), 455 per-awakening events.tsv tables + task-multipleawakenings_events.json, BrainAmp MR plus acquisition metadata in *_eeg.json, LICENSE, and tracked derivatives/neuralreport/report.html directly in git.
 1.0.1 2026-12-06
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
-
-1.0.0 2026-12-06
-  - NEMAR BIDS conversion of DeGennaro_MultipleAwakenings (DOI 10.6084/m9.figshare.22086266.v2): recordings converted without altering the signals.
+  - Initial BIDS-EEG conversion and NeuralReport QC of DREAM Database Set 9 (10.6084/m9.figshare.22086266.v2).
