@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_MultipleAwakenings",
-  "description": "Polysomnographic EEG recordings from 19 healthy adults undergoing serial provoked awakenings from REM and NREM sleep, released as Set 9 of the Dream EEG and Mentation (DREAM) database. The dataset includes 455 pre-awakening recordings with per-awakening classifications of sleep stage and dream experience. It supports research on the electrophysiological correlates of dream recall.",
-  "methods_description": "Participants slept in a sound-proof sleep laboratory over 2 or 3 nights separated by at least one week. Planned awakenings were triggered after at least 5 minutes of stable sleep by calling the participant's name over an intercom, and participants reported whether they had been dreaming. Data were recorded with a Brain Products BrainAmp MR plus and EasyCap at 250 Hz. The 32 channels comprised 28 scalp EEG channels (10-10 system, referenced to averaged mastoids), 2 EOG channels, and 2 submental EMG channels.",
+  "description": "Polysomnographic EEG dataset from the Dream EEG and Mentation (DREAM) Database Set 9, collected with a serial multiple-awakenings protocol in 19 healthy adults. It contains 455 pre-awakening recordings (about 207 hours) from REM and NREM sleep, each labelled by whether the participant reported dream experience. The data support research on the electrophysiological correlates of dream recall.",
+  "methods_description": "Participants slept for 2 or 3 nights, at least one week apart, in a sound-proof sleep laboratory. Provoked awakenings from REM or NREM sleep were made after at least 5 minutes without a stage shift, and participants reported whether they had been dreaming. Recordings used a Brain Products BrainAmp MR plus with an EasyCap at 250 Hz and 32 channels: 28 scalp EEG channels (10-10 system, averaged-mastoid reference), 2 EOG channels and 2 submental EMG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "polysomnography"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "REM sleep"
@@ -36,7 +34,7 @@
       "term": "dream recall"
     },
     {
-      "term": "serial awakenings"
+      "term": "multiple awakenings"
     }
   ],
   "related_identifiers": [
@@ -77,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0ed14f4085c0c92a6e0e6c4496670e7e7a064416b97e4513cf63797212341aec"
+  "source_hash": "01793040750fc6f0d760aebea5c6edaa29e5a68d99459c258b75d37fee35d085"
 }
