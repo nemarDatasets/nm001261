@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Serena Scarpelli": {
+      "orcid": "0000-0002-9260-7111"
+    },
+    "Luigi De Gennaro": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.22086266.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001261",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001261",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "DeGennaro_MultipleAwakenings",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "11.10 GB (457 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A dream EEG and mentation dataset of polysomnographic recordings collected through multiple provoked awakenings in 19 healthy participants at Sapienza University of Rome (2013-2018). Awakenings occurred during REM, N1 and N2 sleep, and participants gave categorical reports of whether they had a dream experience. The BIDS conversion contains 455 EDF recordings (about 206.8 hours) sampled at 250 Hz, intended for studying electrophysiological correlates of dream recall.",
+  "methods_description": "Healthy adult participants (age 18-30) underwent sleep recordings with provoked awakenings at mixed times of night. After each awakening they gave a categorical report of whether they had a dream experience. EEG was recorded and stored as EDF files at 250 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+    },
+    {
+      "term": "dream recall"
+    },
+    {
+      "term": "multiple awakenings"
+    },
+    {
+      "term": "polysomnography"
+    }
+  ],
+  "source_hash": "9d487e056b3437feb15bce14d4ad8bbc21699a63a58dd87dc138436b2cf75212"
+}
