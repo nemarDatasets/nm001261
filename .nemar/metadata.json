@@ -1,12 +1,44 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DeGennaro_MultipleAwakenings",
+  "description": "Polysomnographic EEG recordings from 19 healthy adults undergoing serial provoked awakenings from REM and NREM sleep, released as Set 9 of the Dream EEG and Mentation (DREAM) database. The dataset includes 455 pre-awakening recordings with per-awakening classifications of sleep stage and dream experience. It supports research on the electrophysiological correlates of dream recall.",
+  "methods_description": "Participants slept in a sound-proof sleep laboratory over 2 or 3 nights separated by at least one week. Planned awakenings were triggered after at least 5 minutes of stable sleep by calling the participant's name over an intercom, and participants reported whether they had been dreaming. Data were recorded with a Brain Products BrainAmp MR plus and EasyCap at 250 Hz. The 32 channels comprised 28 scalp EEG channels (10-10 system, referenced to averaged mastoids), 2 EOG channels, and 2 submental EMG channels.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Serena Scarpelli": {
       "orcid": "0000-0002-9260-7111"
     },
-    "Luigi De Gennaro": {}
+    "Luigi De Gennaro": {
+      "orcid": "0000-0003-3613-6631"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "REM sleep"
+    },
+    {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "dream recall"
+    },
+    {
+      "term": "serial awakenings"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22086266.v2",
@@ -22,16 +54,18 @@
       "identifier": "https://nemar.org/dataset/nm001261",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.2147/NSS.S279786",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "DeGennaro_MultipleAwakenings",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "11.10 GB (457 files)"
   ],
@@ -43,31 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A dream EEG and mentation dataset of polysomnographic recordings collected through multiple provoked awakenings in 19 healthy participants at Sapienza University of Rome (2013-2018). Awakenings occurred during REM, N1 and N2 sleep, and participants gave categorical reports of whether they had a dream experience. The BIDS conversion contains 455 EDF recordings (about 206.8 hours) sampled at 250 Hz, intended for studying electrophysiological correlates of dream recall.",
-  "methods_description": "Healthy adult participants (age 18-30) underwent sleep recordings with provoked awakenings at mixed times of night. After each awakening they gave a categorical report of whether they had a dream experience. EEG was recorded and stored as EDF files at 250 Hz.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
-    },
-    {
-      "term": "Sleep, REM",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
-    },
-    {
-      "term": "dream recall"
-    },
-    {
-      "term": "multiple awakenings"
-    },
-    {
-      "term": "polysomnography"
-    }
-  ],
-  "source_hash": "9d487e056b3437feb15bce14d4ad8bbc21699a63a58dd87dc138436b2cf75212"
+  "source_hash": "0ed14f4085c0c92a6e0e6c4496670e7e7a064416b97e4513cf63797212341aec"
 }
