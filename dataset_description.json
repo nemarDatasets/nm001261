@@ -1,5 +1,5 @@
 {
-  "Name": "DeGennaro_MultipleAwakenings",
+  "Name": "DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -23,5 +23,5 @@
       "Version": "2"
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

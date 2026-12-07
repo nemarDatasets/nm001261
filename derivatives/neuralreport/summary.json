@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T12:07:44+00:00",
   "dataset_id": "bids",
-  "dataset_title": "DeGennaro_MultipleAwakenings",
+  "dataset_title": "DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

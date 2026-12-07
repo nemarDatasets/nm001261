@@ -1,3 +1,6 @@
+1.0.4 2026-12-07
+  - Updated conversion Name and README heading to 'DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings' while citing the upstream Figshare v2 title ('DeGennaro_MultipleAwakenings', 10.6084/m9.figshare.22086266.v2) separately and documenting converted vs omitted source files.
+
 1.0.3 2026-12-06
   - Aligned *_channels.tsv filter columns across all 455 runs with BrainAmp MR plus hardware passbands from Scarpelli et al. (2020) (low_cutoff=0.53, high_cutoff=30.0, notch=50.0 on 28 EEG channels; n/a on EOG1/EOG2/EMG1/EMG2) and restored complete CHANGES version history.
 

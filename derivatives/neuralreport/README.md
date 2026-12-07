@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `DeGennaro_MultipleAwakenings`.
+Automated signal quality and feasibility summary for `DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
