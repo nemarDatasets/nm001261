@@ -1,3 +1,7 @@
+1.0.5 2026-12-11
+  - Set Name in dataset_description.json (and the NeuralReport summary/README) to the published source dataset title 'DeGennaro_MultipleAwakenings' (10.6084/m9.figshare.22086266.v2) as requested by NEMAR review; the DREAM Database Set 9 collection, serial-awakening study design and the actual recording scope (raw sleep polysomnography with EEG/EOG/EMG) are described in the README. No data files changed.
+  - Added .gitattributes keeping *.html, *.json and *.tsv in regular Git (never annexed).
+
 1.0.4 2026-12-07
   - Updated conversion Name and README heading to 'DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings' while citing the upstream Figshare v2 title ('DeGennaro_MultipleAwakenings', 10.6084/m9.figshare.22086266.v2) separately and documenting converted vs omitted source files.
 

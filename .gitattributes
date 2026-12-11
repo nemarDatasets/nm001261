@@ -1,0 +1,3 @@
+*.html annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing

@@ -1,4 +1,6 @@
-# DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings
+# DeGennaro_MultipleAwakenings
+
+**Scope in this NEMAR release:** `Name` in `dataset_description.json` is the published source dataset title (`DeGennaro_MultipleAwakenings`, DOI `10.6084/m9.figshare.22086266.v2`). This release is the Dream EEG and Mentation (DREAM) Database **Set 9** collection, a **serial-awakening** study design (provoked awakenings from REM and NREM sleep with dream-experience reports), and its actual recording scope is **raw overnight sleep polysomnography with scalp EEG, EOG and submental EMG** (`DatasetType: raw`; `19` healthy adults, `455` pre-awakening recordings, `206.7989 h`).
 
 ## Overview
 
