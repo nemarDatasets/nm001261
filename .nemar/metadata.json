@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "DREAM Database Set 9 (DeGennaro MultipleAwakenings): Sleep Polysomnography and EEG Recordings",
-  "description": "A BIDS-formatted release of DREAM Database Set 9, containing overnight polysomnography and EEG recordings from 19 healthy adults who underwent serial provoked awakenings from REM and NREM sleep. After each awakening, participants reported whether they had experienced dreaming. The dataset comprises 455 pre-awakening recordings with per-awakening annotations of sleep stage and dream experience. It was collected at Sapienza University of Rome to study the electrophysiological correlates of dream recall.",
-  "methods_description": "Participants slept for 2-3 nights, each separated by at least one week, in a sound-proof, temperature-controlled laboratory. Awakenings were provoked from REM or NREM sleep after at least 5 minutes without stage shifts. Recordings used a Brain Products BrainAmp MR plus with EasyCap at 250 Hz. They comprised 28 scalp EEG channels (10-10 system, referenced to averaged mastoids), 2 EOG channels and 2 submental EMG channels.",
+  "title": "DeGennaro_MultipleAwakenings",
+  "description": "Overnight polysomnography recordings (scalp EEG, EOG, submental EMG) from 19 healthy adults undergoing serial provoked awakenings from REM and NREM sleep, with reports of dream experience collected after each awakening. The release contains 455 pre-awakening recordings (about 206.8 hours) and is Set 9 of the Dream EEG and Mentation (DREAM) Database. It supports investigation of the electrophysiological correlates of dream recall.",
+  "methods_description": "Participants slept for 2 or 3 nights, separated by at least one week, in a sound-proof, temperature-controlled laboratory. Planned awakenings from REM or NREM sleep occurred after at least 5 minutes without a stage shift, with the participant's name called over an intercom. Participants then reported whether they had experienced dreaming. Data were recorded with a Brain Products BrainAmp MR plus and EasyCap at 250 Hz on 32 channels: 28 scalp EEG (10-10 system, averaged-mastoid reference), 2 EOG and 2 EMG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,21 +22,21 @@
       "term": "polysomnography"
     },
     {
-      "term": "dreaming"
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
       "term": "REM sleep"
     },
     {
-      "term": "multiple awakenings"
+      "term": "NREM sleep"
+    },
+    {
+      "term": "serial awakenings"
     },
     {
       "term": "dream recall"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3e216334b2a5b2c4f919af7d5d19eb1d073400026f84e331dfad371b015c590a"
+  "source_hash": "c7e7d3d0fe9eda07cace45bd9f7d494c0fd2a6c5e5490463e1c25982a39f3ecc"
 }
