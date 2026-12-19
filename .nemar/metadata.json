@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_MultipleAwakenings",
-  "description": "Overnight polysomnography recordings (scalp EEG, EOG, submental EMG) from 19 healthy adults undergoing serial provoked awakenings from REM and NREM sleep, with reports of dream experience collected after each awakening. The release contains 455 pre-awakening recordings (about 206.8 hours) and is Set 9 of the Dream EEG and Mentation (DREAM) Database. It supports investigation of the electrophysiological correlates of dream recall.",
-  "methods_description": "Participants slept for 2 or 3 nights, separated by at least one week, in a sound-proof, temperature-controlled laboratory. Planned awakenings from REM or NREM sleep occurred after at least 5 minutes without a stage shift, with the participant's name called over an intercom. Participants then reported whether they had experienced dreaming. Data were recorded with a Brain Products BrainAmp MR plus and EasyCap at 250 Hz on 32 channels: 28 scalp EEG (10-10 system, averaged-mastoid reference), 2 EOG and 2 EMG.",
+  "description": "Overnight polysomnography recordings with scalp EEG, EOG and submental EMG from 19 healthy adults undergoing a serial-awakening protocol. Provoked awakenings from REM and NREM sleep were followed by reports of whether a dream was experienced, giving 455 pre-awakening recordings. This is DREAM Database Set 9, released in BIDS format to study the electrophysiological correlates of dream recall.",
+  "methods_description": "Participants slept in a sound-proof, temperature-controlled laboratory over 2 or 3 nights separated by at least one week. Planned awakenings from REM or NREM sleep were made after at least 5 minutes without a stage shift, and participants then reported whether they had experienced dreaming. Data were recorded at 250 Hz with a Brain Products BrainAmp MR plus and EasyCap: 28 scalp EEG channels in the 10-10 system referenced to the averaged mastoids, 2 EOG channels and 2 submental EMG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "polysomnography"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "REM sleep"
@@ -67,7 +65,7 @@
     "eeg"
   ],
   "sizes": [
-    "11.10 GB (457 files)"
+    "18.09 GB (739 files)"
   ],
   "formats": [
     ".edf",
@@ -77,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c7e7d3d0fe9eda07cace45bd9f7d494c0fd2a6c5e5490463e1c25982a39f3ecc"
+  "source_hash": "ed7df7acb2d31b3957da1dfeae55db4ae875c931d70c0c2968d3c6cf71df290c"
 }
